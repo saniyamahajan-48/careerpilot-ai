@@ -1,0 +1,33 @@
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Firebase credentials
+serviceAccountKey.json
+firebase-adminsdk*.json
+credentials.json
+
+# Private files
+uploads/
+private_resumes/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
