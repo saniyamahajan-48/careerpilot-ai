@@ -1,0 +1,123 @@
+{
+  "info": {
+    "_postman_id": "eb25b0ce-cd93-4839-a0a3-29c14cab3c8f",
+    "name": "careerpilot AI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60676774",
+    "_collection_link": "https://go.postman.co/collection/60676774-eb25b0ce-cd93-4839-a0a3-29c14cab3c8f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Health check",
+      "item": [
+        {
+          "name": "Root API",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Backend Health Check",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/v1/health",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "health"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Database Health check",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/v1/health/db",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "v1",
+                "health",
+                "db"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Authentication",
+      "item": []
+    },
+    {
+      "name": "User profile",
+      "item": []
+    },
+    {
+      "name": "resume analysis",
+      "item": []
+    },
+    {
+      "name": "Jobs and Internships",
+      "item": []
+    },
+    {
+      "name": "Job Matching",
+      "item": []
+    },
+    {
+      "name": "Skill gap analysis",
+      "item": []
+    },
+    {
+      "name": "interview preparation",
+      "item": []
+    },
+    {
+      "name": "application tracker",
+      "item": []
+    },
+    {
+      "name": "admin",
+      "item": []
+    }
+  ]
+}

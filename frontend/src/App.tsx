@@ -1,4 +1,5 @@
 
+import BackendStatus from "./components/BackendStatus";
 import {
   GraduationCap,
   ArrowRight,
@@ -175,7 +176,9 @@ function App() {
 
         </div>
       </section>
-
+<div className="mx-auto max-w-5xl px-6 py-8">
+  <BackendStatus />
+</div>
       {/* Footer */}
       <footer className="border-t border-slate-800 py-7 text-center text-slate-500 text-sm">
         © {new Date().getFullYear()} CareerPilot AI.
