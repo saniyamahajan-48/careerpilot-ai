@@ -31,3 +31,5 @@ private_resumes/
 # Operating system
 .DS_Store
 Thumbs.db
+# Local IDE settings
+.vscode/
