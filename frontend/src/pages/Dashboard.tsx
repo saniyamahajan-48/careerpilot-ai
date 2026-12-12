@@ -17,6 +17,7 @@ import {
 
 import { useAuth } from "../hooks/useAuth";
 import { logoutUser } from "../services/authService";
+import VerifiedUser from "../components/VerifiedUser";
 
 const modules = [
   {
@@ -158,6 +159,11 @@ export default function Dashboard() {
             {currentUser?.email}
           </div>
 
+        </section>
+
+        {/* Backend Authentication Verification - Day 4 */}
+        <section className="mt-8">
+          <VerifiedUser />
         </section>
 
         {/* Career Modules */}

@@ -1,4 +1,4 @@
-
+from app.api.auth import router as auth_router
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text
@@ -13,7 +13,7 @@ app = FastAPI(
     description="Backend API for AI-powered career assistance platform",
     version=settings.APP_VERSION
 )
-
+app.include_router(auth_router)
 
 app.add_middleware(
     CORSMiddleware,

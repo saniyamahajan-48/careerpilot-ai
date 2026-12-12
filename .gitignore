@@ -21,6 +21,18 @@ serviceAccountKey.json
 firebase-adminsdk*.json
 credentials.json
 
+# Firebase private credentials
+firebase-admin-key.json
+serviceAccountKey.json
+firebase-adminsdk*.json
+credentials.json
+credentials/
+.careerpilot-secrets/
+
+# Environment variables
+.env
+.env.*
+!.env.example
 # Private files
 uploads/
 private_resumes/
